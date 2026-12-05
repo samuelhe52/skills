@@ -1,6 +1,6 @@
 ---
 name: html-slides
-description: "Build, edit, render-check, or export to PDF a 16:9 HTML slide deck from a bundled template with math, charts, tables, figures, light and dark themes, zoom-safe navigation, and in-browser highlights and notes. Use whenever the user wants HTML slides, a browser deck, or a talk or group-meeting presentation on any topic, including when they ask for slides and name no file format (e.g. 'make slides for my results', '做一份组会slides'). Provides the deck frame and tools; what the deck says comes from the user or the calling skill. Not for .pptx or .potx files, which the pptx skill handles."
+description: "Build, edit, render-check, or export to PDF an HTML slide deck from a bundled template. Use whenever the user wants HTML or browser slides, or a talk or group-meeting deck on any topic, even when no format is named (e.g. '做一份组会slides'). Not for .pptx or .potx files."
 ---
 
 # HTML slides

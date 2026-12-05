@@ -1,6 +1,6 @@
 ---
 name: remote-gpu-experiments
-description: Operate ML and research workloads on remote GPU hosts. Use when an agent needs to inspect a remote GPU environment, transfer code or data, launch and monitor jobs, troubleshoot runtime compatibility, or retrieve experiment results over SSH or a workload scheduler.
+description: "Run ML workloads on remote GPU hosts over SSH or a scheduler: inspect the environment, transfer code and data, launch and monitor jobs, and retrieve results."
 ---
 
 # Remote GPU Experiments

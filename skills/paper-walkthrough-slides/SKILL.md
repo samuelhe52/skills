@@ -1,6 +1,6 @@
 ---
 name: paper-walkthrough-slides
-description: "Turn a research paper into an HTML slide deck that walks through its argument — motivation, method, theory, experiments, ablations, limitations — using the paper's key figures, rendered math, and charts of its numbers, and closes with a summary and critique. Produces English, Chinese, or both, plus a PDF on request. Use this whenever the user wants slides, a deck, a talk, or a group-meeting presentation about a paper or arXiv link (e.g. 'read this paper and give me an html slide', '把这篇论文做成slides', 'make a Chinese version of the paper slides'), even if they don't say 'walkthrough'. Requires the html-slides skill. Not for slides about the user's own results (use html-slides) or for Markdown paper summaries."
+description: "Turn a research paper into an HTML slide deck that walks through its argument and ends with a summary and critique, in English, Chinese, or both. Use whenever the user wants slides or a talk about a paper or arXiv link (e.g. '把这篇论文做成slides'), even without the word 'walkthrough'. Requires html-slides. Not for slides about the user's own results."
 ---
 
 # Paper walkthrough slides
