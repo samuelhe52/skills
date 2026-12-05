@@ -12,7 +12,6 @@ npx skills add samuelhe52/skills --skill <skill-name>
 
 ## Skills
 
-- `experiment-infra-design`: Design or review experiment infrastructure, including failure handling, recovery, observability, and evidence retention.
 - `html-slides`: Build, render-check, and export 16:9 HTML slide decks from a template with math, charts, tables, figures, and in-browser highlights and notes.
 - `paper-summarization`: Turn a paper or long report into a section-by-section reading guide and an analytical synthesis.
 - `paper-walkthrough-slides`: Turn a paper into an HTML slide deck (English, Chinese, or both) that walks through its argument with the paper's figures, rendered math, and charts, ending in a summary and critique. Requires `html-slides`; install both.
