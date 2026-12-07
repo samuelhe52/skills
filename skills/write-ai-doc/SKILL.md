@@ -1,6 +1,6 @@
 ---
 name: write-ai-doc
-description: Create and maintain curated docs-ai/ records for substantial features and non-trivial, decision-shaping fixes (numbered entries with 000-plan.md before implementation and 001-action.md after). Do not use for reviews, audits, routine investigations, working notes, or status reports unless the maintainer explicitly asks for a docs-ai/ record.
+description: Create and maintain curated docs-ai/ records for substantial features and non-trivial, decision-shaping fixes (numbered entries with 000-plan.md before implementation and 001-action.md after). Do not use for reviews, audits, routine investigations, working notes, or status reports unless the maintainer explicitly asks for a docs-ai/ record. Use this workflow only in projects that have already adopted docs-ai/, never create docs-ai/ unprompted.
 ---
 
 # Write AI Doc
@@ -45,25 +45,30 @@ If the change replaces the entry's approach rather than patching it, open a NEW 
 ```markdown
 # NNN — <Title>: Plan
 
-| | |
-| --- | --- |
-| **Status** | Planned \| Implemented \| Superseded by <link> |
-| **Anchor date** | YYYY-MM-DD |
-| **Related** | [NNN-other](../NNN-other/000-plan.md), `docs/...` |
+|                 |                                                   |
+| --------------- | ------------------------------------------------- |
+| **Status**      | Planned \| Implemented \| Superseded by <link>    |
+| **Anchor date** | YYYY-MM-DD                                        |
+| **Related**     | [NNN-other](../NNN-other/000-plan.md), `docs/...` |
 
 ## Background
+
 The product problem/pain and its context; for a fix, the observed symptom.
 
 ## Goals
+
 Bullets. Add a **Non-goals** subsection when scope exclusion is a real decision.
 
 ## Design / Approach
+
 The intended approach; name the key types/files it touches.
 
 ## Alternatives & decisions
+
 Options considered and why the chosen one won. Record decisions, not just designs.
 
 ## Amendments
+
 (append `- Updated YYYY-MM-DD: ... — see [00N-topic.md](00N-topic.md)` lines here)
 ```
 
@@ -73,16 +78,20 @@ Options considered and why the chosen one won. Record decisions, not just design
 # NNN — <Title>: Action Log
 
 ## Timeline
+
 | Date | Change | Ref |
-| --- | --- | --- |
+| ---- | ------ | --- |
 
 ## Outcome & current state (as of YYYY-MM-DD)
+
 What exists in code now; key files/types with repo-relative paths.
 
 ## Deviations from plan
+
 Where reality diverged from 000-plan.md, or "None known."
 
 ## Open questions
+
 Unverified claims, oddities worth revisiting, or "None."
 ```
 
@@ -92,9 +101,11 @@ Unverified claims, oddities worth revisiting, or "None."
 # NNN.00M — <Topic>
 
 ## Context
+
 Why this follow-up happened.
 
 ## Change
+
 What was done. | ## Refs: commits | ## Current state (optional)
 ```
 
