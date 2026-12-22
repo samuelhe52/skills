@@ -19,16 +19,13 @@ npx skills add samuelhe52/skills --skill <skill-name>
 - `docs-ai-research`: Keep a research project's `docs-ai/` knowledge base: one living document per topic, one section per research question, current answer first, reversals kept beside what they replaced. For research repos; `write-ai-doc` is the engineering counterpart. Project rules go in the repo's `docs-ai/workflow.md`.
 - `write-ai-doc`: Keep a project's `docs-ai/` decision records: a plan before a substantial feature or decision-shaping fix, an action log after, and amendments for follow-ups. Project rules go in the repo's `docs-ai/workflow.md`. Adapted from onevcat/Prowl.
 
-## Companion CLIs
+## Companion CLI
 
-These skills live in the repositories of the CLIs they drive. Install the CLI first, then the skill:
+This skill lives in the repository of the CLI it drives. Install the CLI first, then the skill:
 
-- `codexctl`: Delegate work to Codex sessions on the local app-server daemon.
-  CLI: [samuelhe52/codexctl](https://github.com/samuelhe52/codexctl) (`./install.sh`).
-  Skill: `npx skills add samuelhe52/codexctl --skill codexctl`
-- `c3tl`: Delegate work to Claude Code background sessions, using codexctl's JSON protocol.
-  CLI: [samuelhe52/c3tl](https://github.com/samuelhe52/c3tl) (`./install.sh`).
-  Skill: `npx skills add samuelhe52/c3tl --skill c3tl`
+- `thread`: Read, search and control local Claude Code, Codex and OMP sessions, and read Antigravity CLI sessions.
+  CLI: [samuelhe52/thread](https://github.com/samuelhe52/thread) (`./install.sh`).
+  Skill: `npx skills add samuelhe52/thread -g`
 
 ## License
 
