@@ -12,7 +12,7 @@ Fix on your own; never dismiss on your own. A wrong fix shows in the diff and th
 ## Roles
 
 - **You** run the loop. You verify and sort findings, decide when to stop, and write the final list, even when someone else does the fixing.
-- **Reviewer**: independent. Use a fresh context each round, never the agent that wrote or fixed the change. Use whichever reviewer the user names or the environment provides. Give it only the target; filter its findings afterwards.
+- **Reviewer**: independent. Use a fresh context each round, never the agent that wrote or fixed the change. Use whichever reviewer the user names or the environment provides. Give it only the target, and ask it to list what it covered and what it didn't; filter its findings afterwards.
 - **Fixer**: whoever the session's setup or the user says.
 
 Target: the change to review; ask if unclear. Round cap: 3 unless the user says otherwise.
@@ -28,9 +28,9 @@ Target: the change to review; ask if unclear. Round cap: 3 unless the user says 
 
 ## Stop when
 
-- **Clean**: a round has no fix-now items.
-- **Cap**: the round cap is reached. Report the last fixes as unreviewed.
-- **Design signal**: an earlier fix breaks the same area again. Ask the user about a redesign instead of patching again.
+- **Clean**: a round has no fix-now items and the reviewer covered the whole change. If that's round 1, run one more round, asking the fresh reviewer to start from the callers and related code instead of the diff.
+- **Design signal**: an earlier fix breaks the same area again, or most new fix-now items come from earlier fixes. Stop patching. Tell the user what the rounds revealed about the design and recommend what to replan.
+- **Cap**: the round cap is reached. Report the last fixes as unreviewed, and say whether the findings were tapering off or point to a design problem.
 
 ## Final list
 
