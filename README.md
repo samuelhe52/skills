@@ -12,6 +12,7 @@ npx skills add samuelhe52/skills --skill <skill-name>
 
 ## Skills
 
+- `handoff`: Write a short kick-start prompt for a successor, separating decisions from proposals and naming the first action or approval needed. Uses [`thread`](#companion-cli) for session references when available.
 - `html-slides`: Build, render-check, and export 16:9 HTML slide decks from a template with math, charts, tables, figures, and in-browser highlights and notes.
 - `paper-summarization`: Turn a paper or long report into a section-by-section reading guide and an analytical synthesis.
 - `paper-walkthrough-slides`: Turn a paper into an HTML slide deck (English, Chinese, or both) that walks through its argument with the paper's figures, rendered math, and charts, ending in a summary and critique. Requires `html-slides`; install both.
